@@ -22,5 +22,5 @@ WFLW 提供了98关键点标记，共一万张图片。其中7500张用于训练
 
 ##### 300W
 一些数据集的混合: AFW, HELEN, LFPW, IBUG, XM2VTS, FRGC V2. 每个图片68个关键点。因为不同的数据集标注的关键点个数不一样，所以300W挑战赛对上面的部分数据集重新标注为68个landmarks。
-AFW, HELEN, LFPW, IBUG这个几个数据集重新标注， 里面包含图片和关键点标注文件。 下载地址为：https://ibug.doc.ic.ac.uk/resources/facial-point-annotations/
-XM2VTS, FRGC V2 数据集的关键点也被重新标记，关键点坐标文件也在这个链接里面，但是图片得另外下载，貌似得注册申请才能拿到这两个数据集的图片。
+- AFW, HELEN, LFPW, IBUG这个几个数据集重新标注， 里面包含图片和关键点标注文件。 下载地址为：https://ibug.doc.ic.ac.uk/resources/facial-point-annotations/
+- XM2VTS, FRGC V2 数据集的关键点也被重新标记，关键点坐标文件也在这个链接里面，但是图片得另外下载，貌似得注册申请才能拿到这两个数据集的图片。
